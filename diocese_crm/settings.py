@@ -31,9 +31,9 @@ import dj_database_url
 SECRET_KEY = 'django-insecure-yqf+mehdck$krzd%&&c4kx8o_k@^2=f6j^*g8(55qv3ldr!_7_'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = False
 
-ALLOWED_HOSTS = os.getenv('ALLOWED_HOSTS', 'churchcrm.pariseashish.com,www.churchcrm.pariseashish.com,localhost,127.0.0.1').split(',')
+ALLOWED_HOSTS = os.getenv('ALLOWED_HOSTS', 'https://backend-n7sh.onrender.com').split(',')
 
 
 
